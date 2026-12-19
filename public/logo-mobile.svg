@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 64" fill="none">
+  <g transform="translate(32, 32)">
+    <circle cx="0" cy="0" r="24" stroke="#E8D5AE" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="19" stroke="#B65E32" stroke-width="0.9" stroke-dasharray="2.5 3"/>
+    <g stroke="#E8D5AE" stroke-width="1.2" stroke-linecap="round">
+      <path d="M0 -19 L6 -7"/>
+      <path d="M13.5 -13.5 L8 -1"/>
+      <path d="M19 0 L7 6"/>
+      <path d="M13.5 13.5 L1 8"/>
+      <path d="M0 19 L-6 7"/>
+      <path d="M-13.5 13.5 L-8 1"/>
+      <path d="M-19 0 L-7 -6"/>
+      <path d="M-13.5 -13.5 L-1 -8"/>
+    </g>
+    <circle cx="0" cy="0" r="6.5" stroke="#E8D5AE" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="2" fill="#B65E32"/>
+  </g>
+  <text x="68" y="30" fill="#E8D5AE" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="3" font-weight="600">HARISH</text>
+  <text x="69" y="44" fill="#D8C5AA" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="2.8">PHOTO STUDIOS</text>
+</svg>
